@@ -1,0 +1,19 @@
+{
+  "project_title": "Digital Records Management Platform",
+  "background": "A public-facing organization wants to digitize document tracking and approval workflows.",
+  "scope": [
+    "User management",
+    "Document upload",
+    "Approval workflow",
+    "Audit log"
+  ],
+  "timeline_days": 90,
+  "technical_weight": 70,
+  "financial_weight": 30,
+  "mandatory_requirements": [
+    "company_registration",
+    "tax_certificate",
+    "bid_security",
+    "technical_proposal"
+  ]
+}

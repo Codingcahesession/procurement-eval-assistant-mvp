@@ -1,0 +1,23 @@
+[
+  {
+    "vendor": "Vendor A",
+    "status": "Qualified",
+    "price": 92000,
+    "technical_score": 82,
+    "financial_score": 82.61,
+    "total_score": 82.18
+  },
+  {
+    "vendor": "Vendor C",
+    "status": "Qualified",
+    "price": 76000,
+    "technical_score": 74,
+    "financial_score": 100.0,
+    "total_score": 81.8
+  },
+  {
+    "vendor": "Vendor B",
+    "status": "Disqualified",
+    "reason": "Missing: tax_certificate"
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "vendor": "Vendor A",
+    "company_registration": true,
+    "tax_certificate": true,
+    "bid_security": true,
+    "technical_proposal": true,
+    "technical_score": 82,
+    "price": 92000
+  },
+  {
+    "vendor": "Vendor B",
+    "company_registration": true,
+    "tax_certificate": false,
+    "bid_security": true,
+    "technical_proposal": true,
+    "technical_score": 88,
+    "price": 88000
+  },
+  {
+    "vendor": "Vendor C",
+    "company_registration": true,
+    "tax_certificate": true,
+    "bid_security": true,
+    "technical_proposal": true,
+    "technical_score": 74,
+    "price": 76000
+  }
+]
